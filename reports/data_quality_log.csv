@@ -1,0 +1,66 @@
+source,invoice_no,dealer_code,product_raw,qty,rule,action
+north,N-202605-00111,D002,Rotavator 210 CM,3.0,duplicate_invoice_line,dropped
+north,N-202604-00079,D010,RT160,7.0,duplicate_invoice_line,dropped
+north,N-202605-00182,D010,Rotary Tiller 210 cm,6.0,duplicate_invoice_line,dropped
+north,N-202606-00285,D010,Seed-drill 9 row,4.0,duplicate_invoice_line,dropped
+north,N-202605-00119,D003,rotary tiller 210,5.0,duplicate_invoice_line,dropped
+north,N-202608-00474,D009,ROTARY TILLER 160,6.0,duplicate_invoice_line,dropped
+north,N-202604-00078,D009,PHD,2.0,duplicate_invoice_line,dropped
+north,N-202604-00056,D007,Seed Drill 9 Row,4.0,duplicate_invoice_line,dropped
+north,N-202608-00453,D006,Seed Drill 9 Row,6.0,duplicate_invoice_line,dropped
+north,N-202609-00569,D008,Rotary Tiller 210 cm,5.0,duplicate_invoice_line,dropped
+north,N-202604-00011,D002,Rotary Tiller 210 cm,5.0,duplicate_invoice_line,dropped
+west,W-202604-00087,D021,Rotavator 210 CM,1.0,duplicate_invoice_line,dropped
+west,W-202608-00450,D018,SD09,1.0,duplicate_invoice_line,dropped
+west,W-202606-00251,D018,post hole digger,1.0,duplicate_invoice_line,dropped
+west,W-202607-00363,D019,MULCHER PRO,2.0,duplicate_invoice_line,dropped
+west,W-202609-00524,D016,SD09,3.0,duplicate_invoice_line,dropped
+west,W-202607-00356,D019,rt-160,4.0,duplicate_invoice_line,dropped
+west,W-202608-00412,D014,Rotavator 210 CM,3.0,duplicate_invoice_line,dropped
+west,W-202605-00166,D020,rotary tiller 210,3.0,duplicate_invoice_line,dropped
+west,W-202604-00071,D019,SEED DRILL 9R,2.0,duplicate_invoice_line,dropped
+west,W-202608-00403,D013,rotary tiller 210,3.0,duplicate_invoice_line,dropped
+west,W-202609-00561,D020,rotary tiller 210,4.0,duplicate_invoice_line,dropped
+south,S-202604-00056,D027,Mulcher-Pro,1.0,duplicate_invoice_line,dropped
+south,S-202608-00421,D025,MULCHER PRO,1.0,duplicate_invoice_line,dropped
+south,S-202608-00408,D024,SD09,1.0,duplicate_invoice_line,dropped
+south,S-202605-00105,D023,SD09,1.0,duplicate_invoice_line,dropped
+south,S-202609-00544,D029,SD09,3.0,duplicate_invoice_line,dropped
+south,S-202604-00080,D030,RT 210,3.0,duplicate_invoice_line,dropped
+south,S-202606-00209,D024,Seed Drill 9 Row,6.0,duplicate_invoice_line,dropped
+south,S-202609-00527,D027,MP02,4.0,duplicate_invoice_line,dropped
+south,S-202606-00258,D029,RT160,5.0,duplicate_invoice_line,dropped
+south,S-202609-00538,D028,Cane Planter,1.0,duplicate_invoice_line,dropped
+north,N-202607-00337,D999,post hole digger,2.0,dealer_not_in_master,dropped (send to sales ops)
+north,N-202606-00274,D999,Rotary Tiller 210 cm,7.0,dealer_not_in_master,dropped (send to sales ops)
+north,N-202607-00314,D999,SD09,1.0,dealer_not_in_master,dropped (send to sales ops)
+west,W-202608-00466,D999,Rotavator 160cm,4.0,dealer_not_in_master,dropped (send to sales ops)
+west,W-202607-00287,D999,RT 210,9.0,dealer_not_in_master,dropped (send to sales ops)
+west,W-202604-00039,D999,RT160,4.0,dealer_not_in_master,dropped (send to sales ops)
+south,S-202609-00484,D999,ROTARY TILLER 160,3.0,dealer_not_in_master,dropped (send to sales ops)
+south,S-202606-00219,D999,Seed Drill 9 Row,1.0,dealer_not_in_master,dropped (send to sales ops)
+south,S-202604-00062,D999,rotary tiller 210,4.0,dealer_not_in_master,dropped (send to sales ops)
+north,N-202606-00219,D003,Seed-drill 9 row,,missing_qty,dropped
+north,N-202605-00142,D005,POST HOLE DIGGER,,missing_qty,dropped
+north,N-202607-00399,D011,Seed Drill 9 Row,,missing_qty,dropped
+north,N-202609-00531,D004,SEED DRILL 9R,,missing_qty,dropped
+north,N-202607-00351,D006,SD09,,missing_qty,dropped
+north,N-202605-00131,D004,post hole digger,,missing_qty,dropped
+west,W-202607-00306,D014,Rotary Tiller 160 cm,,missing_qty,dropped
+west,W-202608-00461,D019,SD09,,missing_qty,dropped
+west,W-202606-00261,D019,Mulcher-Pro,,missing_qty,dropped
+west,W-202608-00392,D012,rotary tiller 210,,missing_qty,dropped
+west,W-202609-00493,D013,RT 210,,missing_qty,dropped
+west,W-202608-00467,D020,ROTARY TILLER 160,,missing_qty,dropped
+south,S-202606-00219,D025,Seed Drill 9 Row,,missing_qty,dropped
+south,S-202609-00522,D027,Rotavator 160cm,,missing_qty,dropped
+south,S-202608-00399,D023,Mulcher-Pro,,missing_qty,dropped
+south,S-202604-00036,D025,SEED DRILL 9R,,missing_qty,dropped
+south,S-202609-00536,D028,PHD,,missing_qty,dropped
+south,S-202609-00505,D025,ROTARY TILLER 160,,missing_qty,dropped
+north,N-202605-00101,D001,Rotary Tiller 210 cm,-1.0,non_positive_qty,dropped (likely sales return keyed as sale)
+north,N-202606-00259,D007,MULCHER PRO,-1.0,non_positive_qty,dropped (likely sales return keyed as sale)
+west,W-202609-00542,D018,Rotary Tiller 210 cm,-1.0,non_positive_qty,dropped (likely sales return keyed as sale)
+west,W-202605-00127,D015,post hole digger,-1.0,non_positive_qty,dropped (likely sales return keyed as sale)
+south,S-202607-00370,D030,POST HOLE DIGGER,-1.0,non_positive_qty,dropped (likely sales return keyed as sale)
+south,S-202605-00172,D030,post hole digger,-1.0,non_positive_qty,dropped (likely sales return keyed as sale)
